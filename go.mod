@@ -1,6 +1,6 @@
 module github.com/devbytes-cloud/freight
 
-go 1.27.3
+go 1.27.5
 
 require (
 	github.com/pterm/pterm v0.12.83
