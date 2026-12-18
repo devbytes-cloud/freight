@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.2](https://github.com/devbytes-cloud/freight/compare/v0.5.1...v0.5.2) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update go module directive (1.27.3 ➔ 1.27.5) ([#112](https://github.com/devbytes-cloud/freight/issues/112)) ([9c71249](https://github.com/devbytes-cloud/freight/commit/9c71249fa9fc2f90cb48099883017212427b870d))
+
 ## [0.5.1](https://github.com/devbytes-cloud/freight/compare/v0.5.0...v0.5.1) (2026-11-17)
 
 
