@@ -39,7 +39,7 @@ jobs:
           git branch --set-upstream-to=origin/main
           git status --short --branch
       - name: Install Flox
-        uses: flox/install-flox-action@01c62cd3b05c23d6d9ed6d420a6f7dcf1ee6437b # v2
+        uses: flox/install-flox-action@01c62cd3b05c23d6d9ed6d420a6f7dcf1ee6437b # v2.8.0
       - name: Publish to Flox Catalog
         run: flox publish --org devbytes freight
         env:
