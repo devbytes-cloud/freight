@@ -1,6 +1,8 @@
 package blueprint
 
 import (
+	"fmt"
+
 	"github.com/devbytes-cloud/freight/internal/githooks"
 
 	"github.com/devbytes-cloud/freight/internal/validate"
@@ -20,5 +22,7 @@ func NewGitHook(gh *githooks.GitHook) (*BluePrint, error) {
 		Path: dir,
 		Type: gh.Name,
 	}
-	return NewBluePrint(gh.Name, gh.Path, gh.Template, path), nil
+
+	absPath := fmt.Sprintf("%s/%s", dir, gh.Path)
+	return NewBluePrint(gh.Name, absPath, gh.Template, path), nil
 }
