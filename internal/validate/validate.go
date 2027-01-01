@@ -7,6 +7,7 @@ import (
 	"strings"
 
 	"github.com/devbytes-cloud/freight/internal/githooks"
+	"github.com/go-git/go-git/v6"
 	"github.com/pterm/pterm"
 )
 
@@ -30,14 +31,23 @@ func GitDirs() error {
 	return nil
 }
 
-// CurrentWD returns the absolute path of the current working directory.
+// CurrentWD returns the absolute path of the current working git directory.
+// This means if you run this function from within a Git repository,
+// it will return the absolute path of the root directory of that repository.
 func CurrentWD() (string, error) {
-	dir, err := os.Getwd()
+	repo, err := git.PlainOpenWithOptions(".", &git.PlainOpenOptions{
+		DetectDotGit: true,
+	})
 	if err != nil {
 		return "", err
 	}
 
-	return dir, nil
+	wt, err := repo.Worktree()
+	if err != nil {
+		return "", err
+	}
+
+	return wt.Filesystem().Root(), nil
 }
 
 // GitHooks validates the provided allow hooks and returns a map of valid hooks.

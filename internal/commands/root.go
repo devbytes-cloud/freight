@@ -54,7 +54,12 @@ func NewRootCmd() *cobra.Command {
 				os.Exit(1)
 			}
 
-			fingerprintPath := ".git/hooks/.fingerprint.yaml"
+			cwd, err := validate.CurrentWD()
+			if err != nil {
+				pterm.Error.Println(err)
+				os.Exit(1)
+			}
+			fingerprintPath := fmt.Sprintf("%s/.git/hooks/.fingerprint.yaml", cwd)
 
 			var freightConfig config.FreightConfig
 			if data, err := os.ReadFile(fingerprintPath); err == nil {
