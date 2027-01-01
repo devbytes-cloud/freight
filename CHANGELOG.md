@@ -1,5 +1,35 @@
 # Changelog
 
+## [1.0.0](https://github.com/devbytes-cloud/freight/compare/v0.5.1...v1.0.0) (2027-01-01)
+
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** Update dependency typescript (5.9.3 ➔ 7.1.2) ([#110](https://github.com/devbytes-cloud/freight/issues/110))
+* **github-action:** Update action golangci/golangci-lint-action (v9.0.0 ➔ v10.0.0) ([#125](https://github.com/devbytes-cloud/freight/issues/125))
+
+### ci
+
+* **github-action:** Update action golangci/golangci-lint-action (v9.0.0 ➔ v10.0.0) ([#125](https://github.com/devbytes-cloud/freight/issues/125)) ([70776cc](https://github.com/devbytes-cloud/freight/commit/70776ccdd5450be5150c97e6ebb8d69ed34647d6))
+
+
+### Features
+
+* **deps:** update dependency @mdx-js/react (3.1.1 ➔ 3.2.0) ([#129](https://github.com/devbytes-cloud/freight/issues/129)) ([d21023f](https://github.com/devbytes-cloud/freight/commit/d21023f178099407e232668edc8044f0b798eae4))
+* **deps:** update dependency lucide-react (1.28.0 ➔ 1.94.0) ([#107](https://github.com/devbytes-cloud/freight/issues/107)) ([77d531e](https://github.com/devbytes-cloud/freight/commit/77d531e110c5a3e4a2240cffaa29a3e37d464058))
+* **deps:** update dependency lucide-react (1.94.0 ➔ 1.95.0) ([#126](https://github.com/devbytes-cloud/freight/issues/126)) ([fdb853a](https://github.com/devbytes-cloud/freight/commit/fdb853a91ece11e747694520174dee5cf9aca53c))
+* **deps:** update dependency lucide-react (1.95.0 ➔ 1.96.0) ([#127](https://github.com/devbytes-cloud/freight/issues/127)) ([2ba3af1](https://github.com/devbytes-cloud/freight/commit/2ba3af1bfffee471ada3039b2656ee82789bc04e))
+* **deps:** update dependency lucide-react (1.96.0 ➔ 1.98.0) ([#128](https://github.com/devbytes-cloud/freight/issues/128)) ([ba8295e](https://github.com/devbytes-cloud/freight/commit/ba8295e52bc4980bd9aa1bcffa9de1e76cf4cc02))
+* **deps:** Update dependency typescript (5.9.3 ➔ 7.1.2) ([#110](https://github.com/devbytes-cloud/freight/issues/110)) ([c81e6cd](https://github.com/devbytes-cloud/freight/commit/c81e6cdce1532402864378f60d32f8534fb0ed75))
+* **deps:** update module github.com/stretchr/testify (v1.11.1 ➔ v1.12.1) ([#108](https://github.com/devbytes-cloud/freight/issues/108)) ([69b03c3](https://github.com/devbytes-cloud/freight/commit/69b03c3c697f5749e77eff4d1251409a320ca66c))
+* **deps:** update react monorepo (19.2.8 ➔ 19.3.1) ([#109](https://github.com/devbytes-cloud/freight/issues/109)) ([6519208](https://github.com/devbytes-cloud/freight/commit/6519208956f2aa9c52bf119fe89795b1b4dd4b47))
+
+
+### Bug Fixes
+
+* **deps:** update go module directive (1.27.3 ➔ 1.27.5) ([#112](https://github.com/devbytes-cloud/freight/issues/112)) ([9c71249](https://github.com/devbytes-cloud/freight/commit/9c71249fa9fc2f90cb48099883017212427b870d))
+* **deps:** update module github.com/pterm/pterm (v0.12.83 ➔ v0.12.85) ([#103](https://github.com/devbytes-cloud/freight/issues/103)) ([8ec3656](https://github.com/devbytes-cloud/freight/commit/8ec36565813d783f255a9ceb33e771bb4cd89426))
+
 ## [0.5.1](https://github.com/devbytes-cloud/freight/compare/v0.5.0...v0.5.1) (2026-11-17)
 
 
